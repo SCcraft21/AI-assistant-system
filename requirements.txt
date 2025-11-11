@@ -1,0 +1,25 @@
+# JARVIS AI - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies
+typing-extensions>=4.0.0
+
+# Optional: Web Interfaces
+gradio>=4.0.0          # For Gradio web UI (recommended)
+flask>=2.3.0           # For Flask API
+fastapi>=0.100.0       # For FastAPI
+uvicorn>=0.23.0        # ASGI server for FastAPI
+pydantic>=2.0.0        # Data validation for FastAPI
+
+# Optional: Joke Database
+pyjokes>=0.6.0         # Programming jokes database
+
+# Optional: NLP Enhancement (if needed in future)
+ textblob>=0.17.0
+ nltk>=3.8.0
+
+# Development Dependencies (optional)
+ pytest>=7.4.0
+ black>=23.0.0        
+ flake8>=6.0.0       
+ mypy>=1.4.0          
